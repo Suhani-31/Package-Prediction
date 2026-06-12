@@ -6,15 +6,15 @@ import numpy as np
 model = joblib.load("regression_model.joblib")
 
 # App title
-st.title("Package Prediction App")
+st.title("💼 Package Prediction App")
 
-st.write("Enter your CGPA to predict the expected package.")
-
+st.write("Predict your expected placement package based on CGPA.")
 # User input
 cgpa = st.number_input(
     "Enter CGPA",
     min_value=0.0,
     max_value=10.0,
+    value = 7.0,
     step=0.1
 )
 
